@@ -27,6 +27,14 @@ object SchemeData {
             incomeLimit = 200000,
             state = "AP",
             description = "Monthly allowance for unemployed youth"
+        ),
+        Scheme(
+            name = "pension",
+            minAge = 60,
+            maxAge = 100,
+            incomeLimit = 200000,
+            state = "AP",
+            description = "NTR bharosa pension sceheme"
         )
     )
 }
